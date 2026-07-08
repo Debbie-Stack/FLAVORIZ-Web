@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="./api-fetch style.css" /> -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-white">
+    <nav class="bg-purple-500/40 sticky top-0 backdrop-blur-2xl">
+    <header class="flex justify-between items-center w-[1200px] mx-auto h-15">
+      <div class="flex">
+        <h1 class="font-bold text-xl font-serif">FLA<span class="text-purple-800 font-bold font-serif text-xl">VORIZ</span></h1>
+      </div>
+      <button
+        class="font-bold text-md font-serif bg-white p-2 rounded-full text-purple-800"
+      ><a href="#recipes"> Explore Recipes </a><i class="fa-notdog fa-solid fa-arrow-right text-purple-800 animate-bounce"></i></button>
+    </header>
+    </nav>
+    <main>
+      <div class="flex w-[1200px] h-screen mx-auto py-10 px-5 rounded-2xl mb-10">
+        <!-- Context div -->
+        <div class=" w-[600px] flex flex-col">
+          <div class="mt-10">
+            <h1 class="text-[80px] font-lg mb-5 font-serif leading-10">Adventure of<span></span> </h1>
+          <h1 class="text-[80px] font-bold text-purple-800 font-serif">Delicacies</h1>
+          <p class="text-lg font-bold text-purple-400">
+            Unlock a world of variety culinary recipes and unleash your inner
+            chef the easy way with Flavoriz.
+          </p>
+          </div>
+          <div class="mt-20 ">
+          <button class="bg-purple-900 text-white rounded-full p-2 px-5 mr-6">
+            Explore Recipes
+            <i
+              style="font-size: 15px"
+              class="fa text-black bg-white rounded-full p-1"
+              >&#xf255;</i
+            >
+          </button>
+          <button class="bg-white shadow-lg rounded-full p-2">
+            Get Our Mobile App
+            <i style="font-size: 15px" class="fa">&#xf019;</i>
+          </button>
+          </div>
+        </div>
+        <!-- Image div -->
+        <div>
+          <img src="./image/e0ba2cb3-75b7-4929-b6fb-8e60ed976905_removalai_preview.png" class="w-[700px] h-[600px] ml-4" alt="">
+        </div>
+      </div>
+
+      <div id="recipes" class="grid grid-cols-3 gap-5 w-[1200px] mx-auto"></div>
+
+    </main>
+    <footer>
+      
+    </footer>
+
+
+    <script src="./api-fetch.js"></script>
+  </body>
+</html>
