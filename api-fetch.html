@@ -16,49 +16,51 @@
   </head>
   <body class="bg-white">
     <nav class="bg-purple-500/40 sticky top-0 backdrop-blur-2xl">
-    <header class="flex justify-between items-center w-[1200px] mx-auto h-15">
-      <div class="flex">
-        <h1 class="font-bold text-xl font-serif">FLA<span class="text-purple-800 font-bold font-serif text-xl">VORIZ</span></h1>
-      </div>
-      <button
-        class="font-bold text-md font-serif bg-white p-2 rounded-full text-purple-800"
-      ><a href="#recipes"> Explore Recipes </a><i class="fa-notdog fa-solid fa-arrow-right text-purple-800 animate-bounce"></i></button>
-    </header>
+      <header class="flex flex-wrap justify-between items-center max-w-6xl mx-auto px-4 py-4 gap-4">
+        <div class="flex items-center">
+          <h1 class="font-bold text-xl font-serif">FLA<span class="text-purple-800 font-bold text-xl">VORIZ</span></h1>
+        </div>
+        <a href="#recipes" class="inline-flex items-center gap-2 bg-white text-purple-800 px-4 py-2 rounded-full font-bold text-sm shadow-sm hover:bg-purple-50 transition">
+          Explore Recipes
+          <i class="fa-solid fa-arrow-right animate-bounce"></i>
+        </a>
+      </header>
     </nav>
     <main>
-      <div class="flex w-[1200px] h-screen mx-auto py-10 px-5 rounded-2xl mb-10">
-        <!-- Context div -->
-        <div class=" w-[600px] flex flex-col">
-          <div class="mt-10">
-            <h1 class="text-[80px] font-lg mb-5 font-serif leading-10">Adventure of<span></span> </h1>
-          <h1 class="text-[80px] font-bold text-purple-800 font-serif">Delicacies</h1>
-          <p class="text-lg font-bold text-purple-400">
-            Unlock a world of variety culinary recipes and unleash your inner
-            chef the easy way with Flavoriz.
-          </p>
-          </div>
-          <div class="mt-20 ">
-          <button class="bg-purple-900 text-white rounded-full p-2 px-5 mr-6">
-            Explore Recipes
-            <i
-              style="font-size: 15px"
-              class="fa text-black bg-white rounded-full p-1"
-              >&#xf255;</i
-            >
-          </button>
-          <button class="bg-white shadow-lg rounded-full p-2">
-            Get Our Mobile App
-            <i style="font-size: 15px" class="fa">&#xf019;</i>
-          </button>
+      <section class="relative w-full overflow-hidden">
+        <img src="./image/e0ba2cb3-75b7-4929-b6fb-8e60ed976905_removalai_preview.png" alt="Flavoriz background" class="absolute block lg:hidden h-full" />
+        <div class="block lg:hidden absolute inset-0 bg-gradient-to-b from-black/40 to-black/35"></div>
+        <div class="relative z-10 flex items-center justify-center min-h-screen px-4 py-10">
+          <div class="max-w-6xl w-full flex flex-col lg:flex-row items-center gap-10">
+            <div class="w-full lg:w-1/2 p-6 ">
+              <div class="mt-6">
+                <h1 class="text-4xl text-white lg:text-black sm:text-5xl md:text-6xl font-bold mb-3 font-serif leading-tight">Adventure of</h1>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold  text-white lg:text-purple-800 font-serif leading-tight">Delicacies</h1>
+                <p class="text-base sm:text-lg font-bold text-white lg:text-purple-400 mt-5 max-w-xl">
+                  Unlock a world of culinary variety and unleash your inner chef the easy way with Flavoriz.
+                </p>
+              </div>
+              <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                <a href="#recipes" class="inline-flex items-center justify-center bg-purple-900 text-white rounded-full px-6 py-3 text-sm font-semibold shadow-lg hover:bg-purple-800 transition">
+                  Explore Recipes
+                  <i style="font-size: 15px" class="fa text-black bg-white rounded-full p-1 ml-2">&#xf255;</i>
+                </a>
+                <button class="inline-flex items-center justify-center bg-white shadow-lg rounded-full px-6 py-3 text-sm font-semibold text-purple-900 hover:bg-purple-50 transition">
+                  Get Our Mobile App
+                  <i style="font-size: 15px" class="fa ml-2">&#xf019;</i>
+                </button>
+              </div>
+            </div>
+            <div class="hidden lg:block lg:w-1/2">
+              <div class="overflow-hidden rounded-3xl shadow-2xl border border-white/30">
+                <img src="./image/e0ba2cb3-75b7-4929-b6fb-8e60ed976905_removalai_preview.png" alt="Flavoriz hero" class="w-full h-full object-cover" />
+              </div>
+            </div>
           </div>
         </div>
-        <!-- Image div -->
-        <div>
-          <img src="./image/e0ba2cb3-75b7-4929-b6fb-8e60ed976905_removalai_preview.png" class="w-[700px] h-[600px] ml-4" alt="">
-        </div>
-      </div>
+      </section>
 
-      <div id="recipes" class="grid grid-cols-3 gap-5 w-[1200px] mx-auto"></div>
+      <div id="recipes" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto px-4 pb-10"></div>
 
     </main>
     <footer>
